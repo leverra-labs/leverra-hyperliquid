@@ -2,7 +2,7 @@
 
 A small Hyperliquid exchange signer in TypeScript. It covers agent-key approval, market and limit orders, TP/SL groups, leverage, cancels and vault trading.
 
-- About 150 lines, two dependencies: `viem` and `@msgpack/msgpack`.
+- About 130 lines, two dependencies: `viem` and `@msgpack/msgpack`.
 - Works in the browser or Node, and keys never leave the process.
 - It signs every order in the [Leverra terminal](https://dapp.leverra.app), straight from the browser to `api.hyperliquid.xyz`.
 
